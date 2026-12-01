@@ -31,7 +31,7 @@ const projects: { title: string; category: string; description: string; tags: st
   },
   {
     title: 'FinMark',
-    category: 'CONSULTING SERVICES · SD MILESTONE 2',
+    category: 'CONSULTING SERVICES',
     description: 'A working prototype for a consulting services platform: sign in, browse services, choose a pricing plan, check out with GCash or Card, and review saved subscriptions. An admin dashboard provides subscriber analytics and order monitoring.',
     tags: ['Working Prototype', 'Input Validation', 'Subscription Workflow'],
     kind: 'consulting',
