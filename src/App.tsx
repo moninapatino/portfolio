@@ -19,8 +19,10 @@ function Icon({ name, className = '' }: { name: IconName; className?: string }) 
 }
 
 const projects: { title: string; category: string; description: string; tags: string[]; kind: string; url?: string; note?: string }[] = [
-  { title: 'KaBarangayConnect', category: 'COMMUNITY & PUBLIC SERVICE', description: 'A web-based barangay management and real-time incident reporting platform built for Barangay Labuin, Pila, Laguna.', tags: ['Web App', 'Database', 'System Design'], kind: 'community', url: 'https://main.d2frkcxjifwyv4.amplifyapp.com/' },
-  { title: 'MotorPH Payroll System', category: 'EMPLOYEE MANAGEMENT & SECURITY', description: 'An employee management system for attendance, payroll, and employee information, enhanced with security logging, audit logging, and SQL injection protection.', tags: ['Employee Management', 'Security Logging', 'Audit Logging', 'SQL Injection Protection'], kind: 'security' },
+  { title: 'KaBarangayConnect', category: 'COMMUNITY & PUBLIC SERVICE', description: 'CAPSTONE PROJECT:A web-based barangay management and real-time incident reporting platform built for Barangay Labuin, Pila, Laguna.', 
+    tags: ['Web App', 'Database', 'Amazon AWS', 'System Design'], kind: 'community', url: 'https://main.d2frkcxjifwyv4.amplifyapp.com/' },
+  { title: 'MotorPH Payroll System', category: 'EMPLOYEE MANAGEMENT AND PAYROLL SYSTEM', description: 'An employee management system for attendance, payroll, and employee information, enhanced with security logging, audit logging, and SQL injection protection.', 
+    tags: ['Employee Management', 'Payroll System', 'Attendance Management', 'Audit Logging', 'Security Logging','SQL Injection Protection'], kind: 'security' },
   {
     title: 'Tray Tayo',
     category: 'FILIPINO FOOD DELIVERY',
