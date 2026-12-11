@@ -42,7 +42,7 @@ const skills: { name: string; icon: IconName; items: string[] }[] = [
   { name: 'QA & Testing', icon: 'check', items: ['Manual Testing', 'Test Case & Test Plan Design', 'User Acceptance Testing (UAT)', 'Security & System Auditing'] },
   { name: 'Development & Cloud', icon: 'code', items: ['HTML/CSS & JavaScript', 'Mobile & Web App Development', 'Docker / Docker Compose', 'Firebase & AWS Serverless'] },
   { name: 'Systems & Databases', icon: 'database', items: ['SQL', 'Windows Server', 'VirtualBox', 'Git'] },
-  { name: 'Productivity & Tools', icon: 'tools', items: ['Microsoft Office Suite', 'Google Workspace', 'Canva', 'Reaper'] },
+  { name: 'Productivity & Tools', icon: 'tools', items: ['Microsoft Office Suite', 'Google Workspace', 'Figma','Canva', 'Reaper'] },
   { name: 'AI Tools', icon: 'code', items: ['Claude', 'VS Code AI', 'ChatGPT', 'DeepSeek'] },
 ];
 
